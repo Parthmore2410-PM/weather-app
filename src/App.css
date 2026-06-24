@@ -1,0 +1,25 @@
+body{
+  background-color:#87CEEB;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+input{
+  padding:10px;
+  margin-right:10px;
+}
+
+button{
+  padding:10px;
+  cursor:pointer;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin-top:20px;
+  border-radius:20px;
+  box-shadow:0 0 10px gray;
+}
